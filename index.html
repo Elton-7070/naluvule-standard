@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Naluvule Standard Junior School</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Naluvule Standard Junior School - Building strong foundations for lifelong success.">
+
+    <!-- Fonts: preload and stylesheet for faster first paint -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet"></noscript>
+
+    <!-- Social preview / SEO -->
+    <meta property="og:title" content="Naluvule Standard Junior School">
+    <meta property="og:description" content="Building strong foundations for lifelong success — academic excellence, character and care.">
+    <meta property="og:image" content="IMG_0007.JPG">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Naluvule Standard Junior School">
+    <meta name="twitter:description" content="Building strong foundations for lifelong success — academic excellence, character and care.">
+    <meta name="twitter:image" content="IMG_0007.JPG">
+
+    <!-- Favicon (SVG data URI) -->
+    <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='100%25' height='100%25' fill='%237A1423'/><text x='50%25' y='55%25' font-size='34' fill='white' text-anchor='middle' font-family='Inter, Arial, sans-serif'>N</text></svg>">
+
+    <!-- GLightbox CSS (gallery lightbox) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <nav class="navbar">
+        <div class="logo">Naluvule Standard Junior School</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+
+            <li class="has-dropdown">
+                <button class="dropdown-toggle" aria-expanded="false" aria-controls="academics-submenu">Academics ▾</button>
+                <ul id="academics-submenu" class="dropdown" role="menu" aria-label="Academics submenu">
+                    <li role="none"><a role="menuitem" href="#academics">Overview</a></li>
+                    <li role="none"><a role="menuitem" href="#academics-lower">Lower Primary</a></li>
+                    <li role="none"><a role="menuitem" href="#academics-upper">Upper Primary</a></li>
+                    <li role="none"><a role="menuitem" href="#academics-co">Co-Curricular</a></li>
+                </ul>
+            </li>
+
+            <li class="has-dropdown">
+                <button class="dropdown-toggle" aria-expanded="false" aria-controls="why-submenu">Why ▾</button>
+                <ul id="why-submenu" class="dropdown" role="menu" aria-label="Why submenu">
+                    <li role="none"><a role="menuitem" href="#why">Overview</a></li>
+                    <li role="none"><a role="menuitem" href="#teachers">Teachers</a></li>
+                    <li role="none"><a role="menuitem" href="#facilities">Facilities</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact" class="btn-nav">Enroll Now</a></li>
+        </ul>
+        <div class="menu-toggle">&#9776;</div>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home" aria-label="Main hero">
+    <div class="hero-split">
+        <div class="hero-left">
+            <h1 class="hero-headline">A safe, caring place to learn</h1>
+            <p class="hero-subtext">We help children build strong reading and math skills, grow in confidence, and learn good values.</p>
+
+            <div class="hero-ctas">
+                <a href="#contact" class="btn-primary">Enroll Now</a>
+                <a href="#about" class="btn-secondary">Visit Campus</a>
+            </div>
+
+            <div class="trust-row" role="status" aria-label="Trust highlights">
+                <div class="trust-item"><span class="trust-title">UNEB Curriculum</span><span class="trust-check">✔️</span></div>
+                <div class="trust-item"><span class="trust-title">Experienced Teachers</span><span class="trust-check">✔️</span></div>
+                <div class="trust-item"><span class="trust-title">Safe &amp; Structured Environment</span><span class="trust-check">✔️</span></div>
+            </div>
+        </div>
+
+        <div class="hero-right" aria-hidden="false">
+                        <div class="hero-image-wrap" id="heroSplitCarousel">
+                                <!-- Slide 1: responsive picture with AVIF/WebP fallbacks; fallback is inline SVG to ensure preview works offline -->
+                                <picture>
+                                    <img class="slide-img active" src="IMG_0007.JPG" alt="Children learning at school" loading="eager" decoding="async" width="1200" height="800">
+                                </picture>
+
+                                <!-- Slide 2 -->
+                                <picture>
+                                    <img class="slide-img" src="IMG_0155.JPG" alt="School building exterior" loading="lazy" decoding="async" width="1200" height="800">
+                                </picture>
+
+                                <!-- Slide 3 -->
+                                <picture>
+                                    <img class="slide-img" src="IMG_0156.JPG" alt="Children playing on school grounds" loading="lazy" decoding="async" width="1200" height="800">
+                                </picture>
+
+                <button class="carousel-control prev" id="splitPrev" aria-label="Previous image">‹</button>
+                <button class="carousel-control next" id="splitNext" aria-label="Next image">›</button>
+
+                <div class="carousel-indicators" id="splitIndicators">
+                    <button class="indicator active" data-slide-to="0" aria-label="Slide 1"></button>
+                    <button class="indicator" data-slide-to="1" aria-label="Slide 2"></button>
+                    <button class="indicator" data-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+
+                <div class="hero-overlay" aria-hidden="true"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT (Enhanced) -->
+<section id="about" class="about-section section">
+    <div class="container about-container">
+        <div class="about-top">
+            <div class="about-intro">
+                <h2 class="about-headline">We help children become confident, curious learners</h2>
+                <p class="about-lead">At Naluvule Standard Junior School we focus on good teaching and a caring environment. Children learn academics, social skills, and strong values.</p>
+                <div class="about-ctas">
+                    <a href="#contact" class="btn-primary">Apply Now</a>
+                    <a href="#contact" class="btn-secondary">Schedule a Visit</a>
+                </div>
+            </div>
+
+            <div class="vision-mission">
+                <div class="about-card">
+                    <h3>Our Vision</h3>
+                    <p>To help every child become a lifelong learner who contributes to their community.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Our Mission</h3>
+                    <p>We offer a balanced curriculum and caring teachers to build confidence and curiosity.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-values">
+            <h4>Core Values</h4>
+            <div class="values-grid">
+                <div class="value-item">
+                    <svg class="value-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2L2 7l10 5 10-5-10-5zm0 6.5L6.2 7 12 4.5 17.8 7 12 8.5zM2 17v-4l10 5 10-5v4l-10 5L2 17z"/></svg>
+                    <span class="value-title">Integrity</span>
+                </div>
+                <div class="value-item">
+                    <svg class="value-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4S14.21 4 12 4 8 5.79 8 8s1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    <span class="value-title">Respect</span>
+                </div>
+                <div class="value-item">
+                    <svg class="value-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                    <span class="value-title">Curiosity</span>
+                </div>
+                <div class="value-item">
+                    <svg class="value-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 6 4 4 6.5 4c1.74 0 3.41.81 4.5 2.09C12.09 4.81 13.76 4 15.5 4 18 4 20 6 20 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    <span class="value-title">Excellence</span>
+                </div>
+                <div class="value-item">
+                    <svg class="value-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l4 4-4 4-4-4 4-4zm0 6l4 4-4 4-4-4 4-4zM2 18h20v2H2v-2z"/></svg>
+                    <span class="value-title">Responsibility</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-stats">
+                <div class="stat-item">
+                    <div class="stat-value">500+</div>
+                    <div class="stat-label">Students</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">25+</div>
+                    <div class="stat-label">Qualified teachers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">100%</div>
+                    <div class="stat-label">PLE participation</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">10+</div>
+                    <div class="stat-label">Years of service</div>
+                </div>
+        </div>
+
+                <div class="about-media">
+                        <h4>School Life</h4>
+                        <div class="media-grid" aria-hidden="false">
+                                <picture>
+                                    <img src="IMG_0157.JPG" alt="Students learning" loading="lazy" decoding="async" width="400" height="300">
+                                </picture>
+
+                                <picture>
+                                    <img src="IMG_0158.JPG" alt="Classroom activity" loading="lazy" decoding="async" width="400" height="300">
+                                </picture>
+
+                                <picture>
+                                    <img src="IMG_0007.JPG" alt="Playground" loading="lazy" decoding="async" width="400" height="300">
+                                </picture>
+                        </div>
+                </div>
+
+    </div>
+</section>
+
+<!-- WHY CHOOSE US (Enhanced) -->
+<section id="why" class="section why-section">
+    <div class="container">
+        <h2 class="why-headline">Why parents choose Naluvule</h2>
+        <p class="why-intro">We offer good teaching, caring staff, and a safe place to learn so children can do well in school and life.</p>
+
+        <div class="features-grid">
+            <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2L2 7l10 5 10-5-10-5zm0 6.5L6.2 7 12 4.5 17.8 7 12 8.5zM2 17v-4l10 5 10-5v4l-10 5L2 17z"/></svg>
+                </div>
+                <h3>Strong academic foundation</h3>
+                <p>A clear curriculum and focused lessons that prepare students for the next grades.</p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4S14.21 4 12 4 8 5.79 8 8s1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                </div>
+                <h3>Experienced teachers</h3>
+                <p>Kind, trained teachers who give personal attention to each child.</p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                </div>
+                <h3>Safe, supportive school</h3>
+                <p>Clear daily routines and caring support for every child's wellbeing.</p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 6 4 4 6.5 4c1.74 0 3.41.81 4.5 2.09C12.09 4.81 13.76 4 15.5 4 18 4 20 6 20 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                </div>
+                <h3>Whole-child development</h3>
+                <p>Sports, music, arts, and clubs to grow skills and confidence.</p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l4 4-4 4-4-4 4-4zm0 6l4 4-4 4-4-4 4-4zM2 18h20v2H2v-2z"/></svg>
+                </div>
+                <h3>Values and character</h3>
+                <p>We teach honesty, respect, and responsibility so children become trusted members of the community.</p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0 8h18v-2H3v2zM7 9h10V7H7v2zM7 13h10v-2H7v2z"/></svg>
+                </div>
+                <h3>Proven results</h3>
+                <p>Strong PLE participation and steady improvement in performance.</p>
+            </article>
+        </div>
+
+        <div class="why-cta">
+            <a href="#contact" class="btn-primary">Apply Now</a>
+            <a href="#contact" class="btn-secondary">Visit Campus</a>
+        </div>
+    </div>
+</section>
+
+<!-- ACADEMICS -->
+<!-- ACADEMICS (Enhanced) -->
+<section id="academics" class="section academics-section">
+    <div class="container">
+        <h2>Academic Programs</h2>
+        <p class="section-lead">We offer a well-rounded curriculum that builds knowledge and good character.</p>
+
+        <div class="programs-grid">
+            <article class="program-card">
+                <h3>Lower Primary</h3>
+                <p>Early reading, basic maths, play-based learning and social skills for P1–P3.</p>
+            </article>
+
+            <article class="program-card">
+                <h3>Upper Primary</h3>
+                <p>Subject learning, exam preparation and leadership chances for P4–P7.</p>
+            </article>
+
+            <article class="program-card">
+                <h3>Co-curricular</h3>
+                <p>Sports, music, arts and clubs to help children try new things and work together.</p>
+            </article>
+
+            <article class="program-card">
+                <h3>Support &amp; Remedial</h3>
+                <p>Extra help for learners who need it, including reading support.</p>
+            </article>
+        </div>
+
+        <div class="director-spotlight">
+            <div class="director-grid">
+                    <div class="director-left">
+                        <figure class="director-photo">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'><rect width='240' height='240' fill='%237A1423'/><text x='50%' y='50%' fill='white' font-family='Poppins, sans-serif' font-size='20' text-anchor='middle' dominant-baseline='middle'>Mr.%20Amwine</text></svg>" alt="Mr. Amwine, School Director" width="240" height="240">
+                        </figure>
+
+                        <div class="director-meta">
+                            <div class="director-name">Mr. Amwine</div>
+                            <div class="director-role">School Director</div>
+                        </div>
+                    </div>
+
+                    <div class="director-message">
+                        <h3>Message from the Director</h3>
+                        <p class="director-welcome">Welcome to Naluvule Standard Junior School. I’m Mr. Amwine. We encourage children to ask questions, try new things and build practical skills. Our teachers aim for high standards, strong values and a safe school for every child.</p>
+                        <p>Please visit us to see learning in action. We look forward to meeting you and your child.</p>
+                    </div>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+<!-- GALLERY (Improved with lightbox) -->
+<section id="gallery" class="section bg-light">
+    <div class="container">
+        <h2>School Life</h2>
+        <p class="section-lead">A glimpse into daily learning, events and activities that make Naluvule a vibrant learning community.</p>
+
+        <div class="gallery-grid">
+            <figure class="media-item">
+                <a href="IMG_0155.JPG" class="glightbox" data-gallery="schoollife">
+                    <img src="IMG_0155.JPG" alt="Pupils in a classroom" loading="lazy" width="400" height="300">
+                </a>
+                
+            </figure>
+
+            <figure class="media-item">
+                <a href="IMG_0156.JPG" class="glightbox" data-gallery="schoollife">
+                    <img src="IMG_0156.JPG" alt="Children playing" loading="lazy" width="400" height="300">
+                </a>
+                
+            </figure>
+
+            <figure class="media-item">
+                <a href="IMG_0157.JPG" class="glightbox" data-gallery="schoollife">
+                    <img src="IMG_0157.JPG" alt="School assembly" loading="lazy" width="400" height="300">
+                </a>
+                
+            </figure>
+
+            <!-- Additional duplicated photos to expand the gallery -->
+            <figure class="media-item">
+                <a href="IMG_0155.JPG" class="glightbox" data-gallery="schoollife">
+                    <img src="IMG_0155.JPG" alt="School building exterior" loading="lazy" width="400" height="300">
+                </a>
+                
+            </figure>
+
+            <figure class="media-item">
+                <a href="IMG_0156.JPG" class="glightbox" data-gallery="schoollife">
+                    <img src="IMG_0156.JPG" alt="Children playing" loading="lazy" width="400" height="300">
+                </a>
+                
+            </figure>
+
+            <figure class="media-item">
+                <a href="IMG_0007.JPG" class="glightbox" data-gallery="schoollife">
+                    <img src="IMG_0007.JPG" alt="Students learning" loading="lazy" width="400" height="300">
+                </a>
+                
+            </figure>
+
+            <figure class="media-item">
+                <a href="IMG_0158.JPG" class="glightbox" data-gallery="schoollife">
+                    <img src="IMG_0158.JPG" alt="Classroom activity" loading="lazy" width="400" height="300">
+                </a>
+                
+            </figure>
+
+            <figure class="media-item">
+                <a href="IMG_0155.JPG" class="glightbox" data-gallery="schoollife">
+                    <img src="IMG_0155.JPG" alt="School building exterior" loading="lazy" width="400" height="300">
+                </a>
+                
+            </figure>
+        </div>
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta">
+    <h2>Admissions open now</h2>
+    <p>Give your child a strong start.</p><br>
+    <a href="#contact" class="btn-primary">Apply today</a>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Contact us</h3>
+                <p><strong>Location:</strong> Naluvule</p>
+                <p><strong>Phone:</strong> <a href="tel:+256XXXXXXXXX">+256 XXX XXX XXX</a></p>
+                <p><strong>Email:</strong> <a href="mailto:info@naluvuleschool.ac.ug">info@naluvuleschool.ac.ug</a></p>
+                <p><strong>Office hours:</strong> Mon–Fri, 8:00 AM–4:00 PM</p>
+                <div class="contact-note">For admissions, tell us your child's current class and preferred start term.</div>
+            </div>
+
+            <form id="contactForm" class="contact-form" novalidate>
+                <div id="contactMessage" role="status" aria-live="polite" class="form-message" aria-hidden="true"></div>
+
+                <div class="form-row">
+                    <label for="fullname">Full Name</label>
+                    <input id="fullname" name="fullname" type="text" required placeholder="Your full name">
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required placeholder="you@example.com">
+                </div>
+
+                <div class="form-row">
+                    <label for="phone">Phone</label>
+                    <input id="phone" name="phone" type="tel" placeholder="+256 ...">
+                </div>
+
+                <div class="form-row">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="How can we help?"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <button type="submit" class="btn-primary">Send Message</button>
+                    <button type="reset" class="btn-secondary">Clear</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container footer-container">
+        <div class="footer-grid">
+            <div class="footer-column">
+                <div class="footer-brand">
+                    <div class="logo">Naluvule Standard Junior School</div>
+                    <p class="footer-desc">Strong academics, kind teachers, and good values for every child.</p>
+                </div>
+
+                <div class="footer-contact">
+                    <p><strong>Address:</strong> Naluvule</p>
+                    <p><strong>Phone:</strong> <a href="tel:+256XXXXXXXXX">+256 XXX XXX XXX</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:info@naluvuleschool.com">info@naluvuleschool.com</a></p>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#academics">Academics</a></li>
+                    <li><a href="#why">Why Choose Us</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Stay Connected</h4>
+                <div class="footer-social" aria-label="Social links">
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M22 12a10 10 0 10-11.5 9.9v-7h-2.3V12h2.3V9.8c0-2.3 1.4-3.6 3.4-3.6.98 0 2 .18 2 .18v2.2h-1.12c-1.1 0-1.44.68-1.44 1.38V12h2.45l-.39 2.9h-2.06v7A10 10 0 0022 12z"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M22 5.92c-.6.27-1.24.45-1.92.53.69-.4 1.2-1.03 1.45-1.78-.64.38-1.35.66-2.11.81A3.49 3.49 0 0015.5 5c-1.93 0-3.5 1.61-3.5 3.6 0 .28.03.55.09.81-2.9-.14-5.48-1.58-7.2-3.75-.3.5-.47 1.08-.47 1.69 0 1.16.6 2.18 1.5 2.78-.56 0-1.08-.17-1.54-.43v.04c0 1.64 1.17 3.01 2.72 3.33-.29.08-.6.12-.92.12-.22 0-.43-.02-.64-.06.44 1.35 1.72 2.34 3.23 2.37A7.02 7.02 0 012 19.54a9.9 9.9 0 005.37 1.57c6.44 0 9.96-5.55 9.96-10.36v-.47c.7-.5 1.3-1.12 1.77-1.82-.63.27-1.3.45-2 .53z"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm5 6.5A4.5 4.5 0 1016.5 13 4.5 4.5 0 0012 8.5zm6.5-.5a1 1 0 11-1-1 1 1 0 011 1z"/></svg>
+                    </a>
+                </div>
+
+                <h4 class="newsletter-title">Join Our Newsletter</h4>
+                <form id="newsletterForm" class="newsletter-form" novalidate>
+                    <label for="newsletterEmail" class="visually-hidden">Email address</label>
+                    <input id="newsletterEmail" type="email" placeholder="you@example.com" required>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                    <div id="newsletterMessage" role="status" aria-live="polite" class="form-message" aria-hidden="true"></div>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="small">&copy; 2026 Naluvule Standard Junior School. All Rights Reserved. <a href="#">Privacy</a> · <a href="#">Terms</a></p>
+        </div>
+    </div>
+</footer>
+
+<!-- GLightbox JS (load before our main script so it's available for init) -->
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
